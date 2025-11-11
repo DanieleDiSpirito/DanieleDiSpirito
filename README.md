@@ -10,3 +10,9 @@
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
+### XKCD Daily Comic \([xkcd.com](https://xkcd.com)\)
+
+![.](https://raw.githubusercontent.com/DanieleDiSpirito/xkcd-daily-comic/main/latest-xkcd.png)
+
+More info on [https://github.com/DanieleDiSpirito/xkcd-daily-comic](https://github.com/DanieleDiSpirito/xkcd-daily-comic)
